@@ -1,0 +1,1 @@
+<h3>Crear formulario</h3><form method="POST"><label>Título</label><input class="form-control mb-2" name="titulo" required><label>Descripción</label><textarea class="form-control mb-2" name="descripcion"></textarea><button class="btn btn-success">Crear</button><a class="btn btn-secondary" href="/sistema/admin/formularios.php">Volver</a></form>

@@ -1,0 +1,1 @@
+<div class="d-flex justify-content-between align-items-center mb-3"><h2>Panel Admin</h2><a href="/sistema/admin/logout.php" class="btn btn-outline-danger">Salir</a></div><div class="list-group"><a href="/sistema/admin/formularios.php" class="list-group-item">Formularios</a><a href="/sistema/admin/intentos.php" class="list-group-item">Intentos</a></div>

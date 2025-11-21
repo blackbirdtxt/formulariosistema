@@ -1,0 +1,1 @@
+<div class="alert alert-success"><h3>Examen completado</h3><p>Tu puntaje: <strong><?=htmlspecialchars($puntaje)?>%</strong></p></div><a class="btn btn-secondary" href="/sistema/formularios/list.php">Volver</a>
